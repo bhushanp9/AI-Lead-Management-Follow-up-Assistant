@@ -1,0 +1,10 @@
+streamlit
+plotly
+pandas
+requests
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+google-genai
+python-dotenv
